@@ -18,7 +18,21 @@ Welcome to the ML-Pipeline wiki!
 <img width="934" alt="Feature Engineering" src="https://user-images.githubusercontent.com/78783675/169678012-e03adac1-a812-4bc0-8d37-2898fcdf1b22.png">
 
 
+# MODEL TRAINING
 
+
+<img width="488" alt="Model Selection " src="https://user-images.githubusercontent.com/78783675/169678040-b0c1b055-a9d0-4fa7-96de-fa6ddbb3613a.png">
+
+
+<img width="535" alt="Algorithm Selection " src="https://user-images.githubusercontent.com/78783675/169678045-737d6217-9640-45f6-8f32-46610f836248.png">
+
+<img width="434" alt="Optimization" src="https://user-images.githubusercontent.com/78783675/169678055-11907e5f-2777-4cae-899e-17dc451bd696.png">
+
+
+
+<img width="1330" alt="Variance during training phase" src="https://user-images.githubusercontent.com/78783675/169678079-4bc870a8-0da2-4d66-b671-15b498ef6882.png">
+
+<img width="707" alt="Loss Function " src="https://user-images.githubusercontent.com/78783675/169678084-ac068a2d-7e35-45c8-a471-50b05ba4fa15.png">
 
 
 
