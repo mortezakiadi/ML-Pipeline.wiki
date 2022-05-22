@@ -40,4 +40,24 @@ Welcome to the ML-Pipeline wiki!
 <img width="707" alt="Loss Function " src="https://user-images.githubusercontent.com/78783675/169678084-ac068a2d-7e35-45c8-a471-50b05ba4fa15.png">
 
 
+# MODEL EVALUATION WITH TEST DATA SET 
+
+<img width="779" alt="Model Evaluation with test data set " src="https://user-images.githubusercontent.com/78783675/169678299-b639969c-56db-40c9-ae9d-8a96f1a8518d.png">
+
+
+
+# SELECTING BEST MODEL BY SEARCHING 
+
+<img width="411" alt="Selecting Best model by searching " src="https://user-images.githubusercontent.com/78783675/169678335-3bf2f044-c5be-4ad5-bb08-a49ab09f6642.png">
+
+
+# SAGEMAKER API
+
+<img width="440" alt="SageMaker API" src="https://user-images.githubusercontent.com/78783675/169678353-2125cd54-e667-4e0b-87d8-b34f69986ce5.png">
+
+# DEPLOYMENT AND MONITORING 
+
+<img width="931" alt="Deployment and Monitoring " src="https://user-images.githubusercontent.com/78783675/169678373-2fbc9d09-9809-48be-8c44-df1c682eb9c9.png">
+
+
 
