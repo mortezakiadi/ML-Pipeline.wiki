@@ -5,6 +5,11 @@ Welcome to the ML-Pipeline wiki!
 
 <img width="725" alt="Visualization " src="https://user-images.githubusercontent.com/78783675/169677992-04b78021-5789-41b5-a66e-aecf5933ac91.png">
 
+![image](https://user-images.githubusercontent.com/78783675/169678174-3a70344f-1366-4712-b459-e7b31b3c311c.png)
+
+![image](https://user-images.githubusercontent.com/78783675/169678210-f81a8ac9-f408-4f0e-b9a8-c1def0ec862f.png)
+
+
 
 
 
