@@ -60,4 +60,6 @@ Welcome to the ML-Pipeline wiki!
 <img width="931" alt="Deployment and Monitoring " src="https://user-images.githubusercontent.com/78783675/169678373-2fbc9d09-9809-48be-8c44-df1c682eb9c9.png">
 
 
+# File Systems for training:
+![image](https://user-images.githubusercontent.com/78783675/169747867-c421806f-cdd2-47c7-96bc-55cd3803c218.png)
 
