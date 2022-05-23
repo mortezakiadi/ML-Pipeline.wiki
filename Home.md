@@ -60,7 +60,7 @@ Welcome to the ML-Pipeline wiki!
 <img width="931" alt="Deployment and Monitoring " src="https://user-images.githubusercontent.com/78783675/169678373-2fbc9d09-9809-48be-8c44-df1c682eb9c9.png">
 
 
-# File Systems for training:
+## # File Systems for training:
 
 ![image](https://user-images.githubusercontent.com/78783675/169748308-42afc6c5-0029-4571-882d-9352eef8cd74.png)
 
@@ -69,4 +69,51 @@ Welcome to the ML-Pipeline wiki!
 ![image](https://user-images.githubusercontent.com/78783675/169748386-10a92dab-6605-4d0c-bdcd-212e99e7205d.png)
 
 
+## Median:
+
+![image](https://user-images.githubusercontent.com/78783675/169748521-f3f3f6cc-5c46-44af-b9d1-f5ef5e744d91.png)
+
+## Box Plot
+![image](https://user-images.githubusercontent.com/78783675/169748581-d15c7a20-ab93-4ac2-b8c9-6e7c0c658cde.png)
+
+## Linear Regression Model Training:
+
+![image](https://user-images.githubusercontent.com/78783675/169748770-0dc3082a-b6b7-4ac9-8520-7d91da0d2197.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/169748795-0af830e8-7b10-43f0-9db6-3145b05f5db8.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/169748840-461c2ce2-4092-4112-ba85-e5566a3814d2.png)
+
+![image](https://user-images.githubusercontent.com/78783675/169748859-a14bff6f-057d-44f9-939e-a2086d3606fa.png)
+
+## From Build to Train:
+
+![image](https://user-images.githubusercontent.com/78783675/169749080-1a4b342a-d157-4381-b877-f109eab5ad7d.png)
+
+
+## Confusion Matrix:
+
+![image](https://user-images.githubusercontent.com/78783675/169749204-90108048-89c2-4dc5-adce-ae01eb9a7cbc.png)
+
+
+## ROC:
+
+![image](https://user-images.githubusercontent.com/78783675/169749298-8443571b-0214-4d68-ba31-c759d36932fb.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/169749351-cd19c8c1-726a-4fad-9113-2d412d8cb534.png)
+
+## Inference Pipeline:
+
+![image](https://user-images.githubusercontent.com/78783675/169749462-80d5af55-d5fd-46f1-9b3c-f1dc48a17854.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/169749519-0b590bd0-20d0-441b-818c-f2cd2b3a9b45.png)
+
+
+## Neo:
+
+![image](https://user-images.githubusercontent.com/78783675/169749578-db560732-4d5e-45fb-a419-0c7a9778490b.png)
 
