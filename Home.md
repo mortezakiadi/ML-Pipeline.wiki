@@ -61,5 +61,12 @@ Welcome to the ML-Pipeline wiki!
 
 
 # File Systems for training:
-![image](https://user-images.githubusercontent.com/78783675/169747867-c421806f-cdd2-47c7-96bc-55cd3803c218.png)
+
+![image](https://user-images.githubusercontent.com/78783675/169748308-42afc6c5-0029-4571-882d-9352eef8cd74.png)
+
+![image](https://user-images.githubusercontent.com/78783675/169748339-7bc1807c-6a72-4ebf-9b4d-caf330754a54.png)
+
+![image](https://user-images.githubusercontent.com/78783675/169748386-10a92dab-6605-4d0c-bdcd-212e99e7205d.png)
+
+
 
