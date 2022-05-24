@@ -103,7 +103,8 @@ Loss function, cost function, objective function:
 The lost function is used to find the best next "weight", w, during training.
 These functions are differentiable, so that gradient descent can be used to optimize them.
 
-![image](https://user-images.githubusercontent.com/78783675/170125645-fb59b1ae-650c-4a3b-9fdc-209db8af9359.png)
+![image](https://user-images.githubusercontent.com/78783675/170125735-a2fd33c0-bb64-4dd3-bd58-ed6195cf8f26.png)
+
 
 
 ## Confusion Matrix:
