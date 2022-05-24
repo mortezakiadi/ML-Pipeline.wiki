@@ -121,7 +121,7 @@ Predict--> calculate the loss --> calculate the gradient (to get new w and b)
 
 ![image](https://user-images.githubusercontent.com/78783675/170127342-61460e45-be40-4b76-a741-afa3c3d7d109.png)
 
-In Classification:
+## In Classification:
 
 Predict --> Sigmoid --> calculate the loss by log loss --> calculate the gradient (to get new w and b) 
 
