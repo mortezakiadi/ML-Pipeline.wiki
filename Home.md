@@ -92,6 +92,10 @@ Welcome to the ML-Pipeline wiki!
 
 ![image](https://user-images.githubusercontent.com/78783675/169749080-1a4b342a-d157-4381-b877-f109eab5ad7d.png)
 
+## Metrics:
+Metrics are functions to evaluate the model performance. They do not need to be differentiable. 
+
+![image](https://user-images.githubusercontent.com/78783675/170124735-52a69a78-4f21-4d9c-8f69-661986394433.png)
 
 ## Confusion Matrix:
 
