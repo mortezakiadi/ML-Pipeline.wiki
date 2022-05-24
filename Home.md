@@ -116,6 +116,15 @@ An example for lost function:
 
 ![image](https://user-images.githubusercontent.com/78783675/170126506-ab6035d1-a359-4484-a292-df0726a8d682.png)
 
+## In Regression:
+Predict--> calculate the loss --> calculate the gradient (to get new w and b) 
+
+![image](https://user-images.githubusercontent.com/78783675/170127342-61460e45-be40-4b76-a741-afa3c3d7d109.png)
+
+In Classification:
+
+Predict --> Sigmoid --> calculate the loss by log loss --> calculate the gradient (to get new w and b) 
+
 ## Confusion Matrix:
 
 ![image](https://user-images.githubusercontent.com/78783675/169749204-90108048-89c2-4dc5-adce-ae01eb9a7cbc.png)
