@@ -97,6 +97,9 @@ Metrics are functions to evaluate the model performance. They do not need to be 
 
 ![image](https://user-images.githubusercontent.com/78783675/170124735-52a69a78-4f21-4d9c-8f69-661986394433.png)
 
+![image](https://user-images.githubusercontent.com/78783675/170125180-8a07ae92-9d29-48dd-9586-2feb1d68ecf3.png)
+
+
 ## Confusion Matrix:
 
 ![image](https://user-images.githubusercontent.com/78783675/169749204-90108048-89c2-4dc5-adce-ae01eb9a7cbc.png)
