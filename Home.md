@@ -99,6 +99,12 @@ Metrics are functions to evaluate the model performance. They do not need to be 
 
 ![image](https://user-images.githubusercontent.com/78783675/170125180-8a07ae92-9d29-48dd-9586-2feb1d68ecf3.png)
 
+Loss function, cost function, objective function:
+The lost function is used to find the best next "weight", w, during training.
+These functions are differentiable, so that gradient descent can be used to optimize them.
+
+![image](https://user-images.githubusercontent.com/78783675/170125645-fb59b1ae-650c-4a3b-9fdc-209db8af9359.png)
+
 
 ## Confusion Matrix:
 
