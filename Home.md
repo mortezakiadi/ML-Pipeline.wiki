@@ -99,13 +99,22 @@ Metrics are functions to evaluate the model performance. They do not need to be 
 
 ![image](https://user-images.githubusercontent.com/78783675/170125180-8a07ae92-9d29-48dd-9586-2feb1d68ecf3.png)
 
-Loss function, cost function, objective function:
+## Loss function, cost function, objective function:
 The lost function is used to find the best next "weight", w, during training.
 These functions are differentiable, so that gradient descent can be used to optimize them.
 
+
 ![image](https://user-images.githubusercontent.com/78783675/170125735-a2fd33c0-bb64-4dd3-bd58-ed6195cf8f26.png)
 
+An example for lost function:
 
+![image](https://user-images.githubusercontent.com/78783675/170126064-2ce079c2-30c1-411d-8337-96f61263615f.png)
+
+## Sigmoid function for binary classification:
+
+![image](https://user-images.githubusercontent.com/78783675/170126320-7a60524d-5985-4680-9b8f-cf883f00f818.png)
+
+![image](https://user-images.githubusercontent.com/78783675/170126506-ab6035d1-a359-4484-a292-df0726a8d682.png)
 
 ## Confusion Matrix:
 
