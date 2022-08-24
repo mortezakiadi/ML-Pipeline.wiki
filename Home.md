@@ -149,3 +149,6 @@ Predict --> Sigmoid --> calculate the loss by log loss --> calculate the gradien
 
 ![image](https://user-images.githubusercontent.com/78783675/169749578-db560732-4d5e-45fb-a419-0c7a9778490b.png)
 
+
+## MLU:
+[MLU](https://mlu-explain.github.io/)
